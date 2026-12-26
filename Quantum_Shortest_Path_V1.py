@@ -66,9 +66,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3341,17 +3341,17 @@ Dijkstra Exact Global MAP | Bellman Verification
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54828304
 TEST       | NLL 16.54839046
-NEXT       | 02 03 04 07 14 18 39
+NEXT       | 02 x 04 y 14 z 39
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54840827
 TEST       | NLL 16.54906561
-NEXT       | 02 10 14 18 25 27 29
+NEXT       | 02 x 14 y 25 z 29
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54801689
 TEST       | NLL 16.55046009
-NEXT       | 01 04 17 19 21 36 38
+NEXT       | 01 x 17 y 21 z 38
 
 ==================================================================
 """
